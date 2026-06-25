@@ -7,8 +7,7 @@ Ejecuta el flujo completo:
 3. Inferencia jerarquica: detector de golpe -> maximos locales -> clasificador de tipo.
 4. Visualizacion interactiva del video procesado con buscador, tabla y flechas.
 
-Este archivo esta pensado para ser leido de arriba a abajo. No modifica main.py,
-config.py ni ningun archivo existente: todo lo generado se guarda en INTERFAZ_2/outputs.
+Todo lo generado se guarda en Interfaz/outputs.
 """
 
 from __future__ import annotations
